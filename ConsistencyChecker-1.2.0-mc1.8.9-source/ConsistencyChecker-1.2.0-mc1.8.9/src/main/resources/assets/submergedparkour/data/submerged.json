@@ -1,0 +1,1194 @@
+{
+  "schemaVersion": 2,
+  "map": "Submerged",
+  "sourceWorkbook": "Strats Sharing SpreadSheet for viewers (1) (1).xlsx",
+  "sourceSheet": "HPK Submerged",
+  "referenceTierMapping": {
+    "Lowest": "No",
+    "Medium": "Easy",
+    "Highest": "Medium",
+    "Higher": "Medium",
+    "Hard": "player-only"
+  },
+  "jumpCount": 122,
+  "checkpoints": [
+    {
+      "number": 1,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "p2cake",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "smooth",
+          "sourceRow": 2
+        },
+        {
+          "index": 2,
+          "name": "cake2ladder",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "1t",
+          "sourceRow": 4
+        },
+        {
+          "index": 3,
+          "name": "slime",
+          "strafeTier": "MEDIUM",
+          "turnTier": "EASY",
+          "strafeRaw": "2t, wad 1t after slime",
+          "turnRaw": "late, free",
+          "sourceRow": 8
+        },
+        {
+          "index": 4,
+          "name": "neo around pane",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "after jump",
+          "sourceRow": 11
+        },
+        {
+          "index": 5,
+          "name": "carpet2slab hh",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 15
+        },
+        {
+          "index": 6,
+          "name": "f2cake",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "after jump",
+          "sourceRow": 16
+        },
+        {
+          "index": 7,
+          "name": "cake2slab",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "hold",
+          "turnRaw": "no",
+          "sourceRow": 18
+        },
+        {
+          "index": 8,
+          "name": "fence bfly",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "",
+          "sourceRow": 19
+        },
+        {
+          "index": 9,
+          "name": "last",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "late flick",
+          "sourceRow": 23
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "squeeze",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wad",
+          "turnRaw": "no",
+          "sourceRow": 24
+        },
+        {
+          "index": 2,
+          "name": "blip",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "after blip",
+          "turnRaw": "after blip",
+          "sourceRow": 26
+        },
+        {
+          "index": 3,
+          "name": "l2l around f",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "ez",
+          "sourceRow": 28
+        },
+        {
+          "index": 4,
+          "name": "l2b tdhh landing",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "late",
+          "sourceRow": 32
+        },
+        {
+          "index": 5,
+          "name": "stair2fence",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "-11t/0t",
+          "turnRaw": "no",
+          "sourceRow": 35
+        },
+        {
+          "index": 6,
+          "name": "pane 2td slime",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "delayed wad, press d bit before slime",
+          "turnRaw": "just in, no turnout",
+          "sourceRow": 36
+        },
+        {
+          "index": 7,
+          "name": "last",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "45",
+          "turnRaw": "",
+          "sourceRow": 41
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "slime2vine",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t, relase 2t after slime",
+          "turnRaw": "on vine",
+          "sourceRow": 42
+        },
+        {
+          "index": 2,
+          "name": "anvil2l",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "0t",
+          "turnRaw": "no",
+          "sourceRow": 43
+        },
+        {
+          "index": 3,
+          "name": "b2w2w",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "0t on blip",
+          "turnRaw": "no",
+          "sourceRow": 44
+        },
+        {
+          "index": 4,
+          "name": "l2blip",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "-1t? on blip 0t",
+          "turnRaw": "no",
+          "sourceRow": 45
+        },
+        {
+          "index": 5,
+          "name": "snow2chest",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "1t",
+          "turnRaw": "no",
+          "sourceRow": 46
+        },
+        {
+          "index": 6,
+          "name": "chest2egg cross",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "0t",
+          "turnRaw": "no",
+          "sourceRow": 47
+        },
+        {
+          "index": 7,
+          "name": "water cw2b2s",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "a for 1t 3t(?) after blipping",
+          "turnRaw": "no",
+          "sourceRow": 48
+        },
+        {
+          "index": 8,
+          "name": "s2p",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "6t",
+          "turnRaw": "no",
+          "sourceRow": 51
+        },
+        {
+          "index": 9,
+          "name": "p2b below pane",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 54
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "first jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "0t",
+          "turnRaw": "1t, sharp",
+          "sourceRow": 56
+        },
+        {
+          "index": 2,
+          "name": "sensor2anvil",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wad",
+          "turnRaw": "no",
+          "sourceRow": 59
+        },
+        {
+          "index": 3,
+          "name": "anvil2s around td",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "release d 1t before jumping, 6t",
+          "turnRaw": "no",
+          "sourceRow": 60
+        },
+        {
+          "index": 4,
+          "name": "s2b",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 62
+        },
+        {
+          "index": 5,
+          "name": "nix neo hhmm",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "~4t",
+          "turnRaw": "smooth preturn to 0",
+          "sourceRow": 64
+        },
+        {
+          "index": 6,
+          "name": "pane2egg",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "1t",
+          "turnRaw": "no",
+          "sourceRow": 66
+        },
+        {
+          "index": 7,
+          "name": "egg2pane",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "1t",
+          "turnRaw": "no",
+          "sourceRow": 67
+        },
+        {
+          "index": 8,
+          "name": "p2s squueze",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "1t",
+          "turnRaw": "no",
+          "sourceRow": 69
+        },
+        {
+          "index": 9,
+          "name": "final slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "45 strafe ->",
+          "turnRaw": "if 3t, very late, if 2t, a bit earlier",
+          "sourceRow": 70
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "4+.5",
+          "strafeTier": "NO",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "no",
+          "turnRaw": "small",
+          "sourceRow": 71
+        },
+        {
+          "index": 2,
+          "name": "slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "0t",
+          "turnRaw": "",
+          "sourceRow": 73
+        },
+        {
+          "index": 3,
+          "name": "next slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "yes",
+          "sourceRow": 76
+        },
+        {
+          "index": 4,
+          "name": "l2td+1",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "",
+          "sourceRow": 78
+        },
+        {
+          "index": 5,
+          "name": "squeeze2water",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "after ladder",
+          "turnRaw": "after ladder",
+          "sourceRow": 82
+        },
+        {
+          "index": 6,
+          "name": "fence bfly",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "",
+          "sourceRow": 84
+        },
+        {
+          "index": 7,
+          "name": "3bc sbbfly",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "",
+          "sourceRow": 88
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "chain to chest",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t, release after a few ticks",
+          "turnRaw": "before pane",
+          "sourceRow": 89
+        },
+        {
+          "index": 2,
+          "name": "4+.5",
+          "strafeTier": "NO",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "no",
+          "turnRaw": "microturn out",
+          "sourceRow": 91
+        },
+        {
+          "index": 3,
+          "name": "blip",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "",
+          "turnRaw": "no",
+          "sourceRow": 93
+        },
+        {
+          "index": 4,
+          "name": "2.5bc s2s2b",
+          "strafeTier": "NO",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "no",
+          "turnRaw": "flick on jump",
+          "sourceRow": 95
+        },
+        {
+          "index": 5,
+          "name": "b2s",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "late, smooth",
+          "sourceRow": 96
+        },
+        {
+          "index": 6,
+          "name": "slime",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "yes",
+          "sourceRow": 98
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "first jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 100
+        },
+        {
+          "index": 2,
+          "name": "tcw2b",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "2t",
+          "turnRaw": "no",
+          "sourceRow": 104
+        },
+        {
+          "index": 3,
+          "name": "3bc b2c",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 105
+        },
+        {
+          "index": 4,
+          "name": "water",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 108
+        },
+        {
+          "index": 5,
+          "name": "2.5bc to cake",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "",
+          "sourceRow": 109
+        },
+        {
+          "index": 6,
+          "name": "slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "on jump",
+          "turnRaw": "smooth to 45",
+          "sourceRow": 110
+        },
+        {
+          "index": 7,
+          "name": "td2s",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 111
+        },
+        {
+          "index": 8,
+          "name": "last jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 112
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "first jump",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 115
+        },
+        {
+          "index": 2,
+          "name": "b2p",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wad",
+          "turnRaw": "no",
+          "sourceRow": 117
+        },
+        {
+          "index": 3,
+          "name": "sp2t2cb",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wad, switch back quickly after",
+          "turnRaw": "no",
+          "sourceRow": 119
+        },
+        {
+          "index": 4,
+          "name": "nix",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "0t",
+          "turnRaw": "",
+          "sourceRow": 121
+        },
+        {
+          "index": 5,
+          "name": "l2cake",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 124
+        },
+        {
+          "index": 6,
+          "name": "slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "0t",
+          "turnRaw": "turn to 90",
+          "sourceRow": 125
+        },
+        {
+          "index": 7,
+          "name": "snow2f",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 130
+        },
+        {
+          "index": 8,
+          "name": "f2sp",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "",
+          "sourceRow": 132
+        },
+        {
+          "index": 9,
+          "name": "p2cake",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "small (recommended)",
+          "sourceRow": 133
+        },
+        {
+          "index": 10,
+          "name": "last jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "hold a the entire time, tap d on jump",
+          "turnRaw": "",
+          "sourceRow": 134
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "water 3b",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 139
+        },
+        {
+          "index": 2,
+          "name": "vine to water under slab",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 142
+        },
+        {
+          "index": 3,
+          "name": "water to slime to vine",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "late",
+          "sourceRow": 143
+        },
+        {
+          "index": 4,
+          "name": "last jump",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "Add W after leaving vine. W+D for 3 ticks, then release D",
+          "turnRaw": "no",
+          "sourceRow": 146
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "p2p2sp",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad, switch back at some point",
+          "turnRaw": "optional",
+          "sourceRow": 149
+        },
+        {
+          "index": 2,
+          "name": "p2p +1",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa, switch to d soon after",
+          "turnRaw": "recommended",
+          "sourceRow": 151
+        },
+        {
+          "index": 3,
+          "name": "sp2cake",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "",
+          "sourceRow": 152
+        },
+        {
+          "index": 4,
+          "name": "cake2tcw2tdsq",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 155
+        },
+        {
+          "index": 5,
+          "name": "piston2anvil",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "3t",
+          "turnRaw": "no",
+          "sourceRow": 157
+        },
+        {
+          "index": 6,
+          "name": "chain2ec",
+          "strafeTier": "NO",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "no",
+          "turnRaw": "preturn",
+          "sourceRow": 158
+        },
+        {
+          "index": 7,
+          "name": "last slime",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "",
+          "sourceRow": 162
+        },
+        {
+          "index": 8,
+          "name": "last jump",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 163
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "p2b +1",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "",
+          "sourceRow": 164
+        },
+        {
+          "index": 2,
+          "name": "cobweb jump",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "",
+          "sourceRow": 166
+        },
+        {
+          "index": 3,
+          "name": "p2td",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "0t",
+          "turnRaw": "no",
+          "sourceRow": 168
+        },
+        {
+          "index": 4,
+          "name": "cw bfly slime",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "",
+          "sourceRow": 170
+        },
+        {
+          "index": 5,
+          "name": "next slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 173
+        },
+        {
+          "index": 6,
+          "name": "piston2vine",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wdwa",
+          "turnRaw": "no",
+          "sourceRow": 177
+        },
+        {
+          "index": 7,
+          "name": "b2c td squeeze",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "",
+          "sourceRow": 179
+        },
+        {
+          "index": 8,
+          "name": "last jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "jump without strafe, then strafe again later",
+          "turnRaw": "late",
+          "sourceRow": 181
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "winged neup chain",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wad",
+          "turnRaw": "no",
+          "sourceRow": 182
+        },
+        {
+          "index": 2,
+          "name": "anvilhh p2slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "straight after first jam",
+          "sourceRow": 183
+        },
+        {
+          "index": 3,
+          "name": "4+1",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 185
+        },
+        {
+          "index": 4,
+          "name": "neo around cw",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "a at some point",
+          "turnRaw": "no",
+          "sourceRow": 186
+        },
+        {
+          "index": 5,
+          "name": "sensor2bed",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "before jumping",
+          "sourceRow": 187
+        },
+        {
+          "index": 6,
+          "name": "squeeze",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 192
+        },
+        {
+          "index": 7,
+          "name": "a2h bfly",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "late",
+          "sourceRow": 196
+        },
+        {
+          "index": 8,
+          "name": "h2endportal",
+          "strafeTier": "NO",
+          "turnTier": "NO",
+          "strafeRaw": "no",
+          "turnRaw": "no",
+          "sourceRow": 197
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "first jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 198
+        },
+        {
+          "index": 2,
+          "name": "td2water2slime2water",
+          "strafeTier": "NO",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "no",
+          "turnRaw": "smooth, 1t after",
+          "sourceRow": 200
+        },
+        {
+          "index": 3,
+          "name": "water2head",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "Hold D right after bump",
+          "turnRaw": "Turn 90 degrees twice, first one can be smooth",
+          "sourceRow": 202
+        },
+        {
+          "index": 4,
+          "name": "head2pane",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "sharp",
+          "sourceRow": 204
+        },
+        {
+          "index": 5,
+          "name": "p2s",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "",
+          "sourceRow": 206
+        },
+        {
+          "index": 6,
+          "name": "anvil2fg with web",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 207
+        },
+        {
+          "index": 7,
+          "name": "fg2p2p2c",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "hold d, jump off first pane without strafe, tap a for 2t after jumping off first pane",
+          "turnRaw": "",
+          "sourceRow": 208
+        },
+        {
+          "index": 8,
+          "name": "last jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 211
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "hopper2tdsq",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "the turn in is important",
+          "sourceRow": 214
+        },
+        {
+          "index": 2,
+          "name": "tdsq2l",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "tap d for 2t on jump",
+          "turnRaw": "stay on",
+          "sourceRow": 216
+        },
+        {
+          "index": 3,
+          "name": "e2b2piston",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "45",
+          "turnRaw": "first straight and then 45",
+          "sourceRow": 220
+        },
+        {
+          "index": 4,
+          "name": "piston2b over pane",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "",
+          "sourceRow": 222
+        },
+        {
+          "index": 5,
+          "name": "slime",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "",
+          "sourceRow": 225
+        },
+        {
+          "index": 6,
+          "name": "last jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 229
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "first jump",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 232
+        },
+        {
+          "index": 2,
+          "name": "chain",
+          "strafeTier": "NO",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "no",
+          "turnRaw": "yes",
+          "sourceRow": 235
+        },
+        {
+          "index": 3,
+          "name": "u neo around td",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "",
+          "turnRaw": "",
+          "sourceRow": 238
+        },
+        {
+          "index": 4,
+          "name": "b2cake around head",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wad",
+          "turnRaw": "no",
+          "sourceRow": 239
+        },
+        {
+          "index": 5,
+          "name": "cake2pane",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t",
+          "turnRaw": "yes",
+          "sourceRow": 240
+        },
+        {
+          "index": 6,
+          "name": "pane2pane2slab nix around chest",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "",
+          "sourceRow": 241
+        },
+        {
+          "index": 7,
+          "name": "last s2f",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "2-5t",
+          "turnRaw": "2-5t",
+          "sourceRow": 242
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "jumps": [
+        {
+          "index": 1,
+          "name": "first jump",
+          "strafeTier": "EASY",
+          "turnTier": "NO",
+          "strafeRaw": "1t",
+          "turnRaw": "no",
+          "sourceRow": 244
+        },
+        {
+          "index": 2,
+          "name": "l2p2p +1",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa",
+          "turnRaw": "optional",
+          "sourceRow": 245
+        },
+        {
+          "index": 3,
+          "name": "Slime",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "1t a, switch to d before slime",
+          "turnRaw": "left then right",
+          "sourceRow": 247
+        },
+        {
+          "index": 4,
+          "name": "r2l cobweb avoid",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "after jump",
+          "turnRaw": "after jump",
+          "sourceRow": 248
+        },
+        {
+          "index": 5,
+          "name": "l2p",
+          "strafeTier": "EASY",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "2/3t",
+          "turnRaw": "to stay on pane",
+          "sourceRow": 249
+        },
+        {
+          "index": 6,
+          "name": "pane2gap over td",
+          "strafeTier": "MEDIUM",
+          "turnTier": "NO",
+          "strafeRaw": "wad",
+          "turnRaw": "no",
+          "sourceRow": 250
+        },
+        {
+          "index": 7,
+          "name": "3bc p2l",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wad",
+          "turnRaw": "late",
+          "sourceRow": 252
+        },
+        {
+          "index": 8,
+          "name": "last jump",
+          "strafeTier": "MEDIUM",
+          "turnTier": "MEDIUM",
+          "strafeRaw": "wdwa on 2bc, release a bit later",
+          "turnRaw": "left on pane and then into squeeze",
+          "sourceRow": 257
+        }
+      ]
+    }
+  ]
+}

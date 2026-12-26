@@ -1,0 +1,123 @@
+﻿CP,Jump#,Jump,StratRaw(G),TurnRaw(H),ReferenceStrat,ReferenceTurn,SourceRow
+1,1,p2cake,wad,smooth,MEDIUM,MEDIUM,2
+1,2,cake2ladder,1t,1t,EASY,MEDIUM,4
+1,3,slime,"2t, wad 1t after slime","late, free",MEDIUM,EASY,8
+1,4,neo around pane,wad,after jump,MEDIUM,MEDIUM,11
+1,5,carpet2slab hh,no,no,NO,NO,15
+1,6,f2cake,1t,after jump,EASY,MEDIUM,16
+1,7,cake2slab,hold,no,EASY,NO,18
+1,8,fence bfly,wdwa,,MEDIUM,MEDIUM,19
+1,9,last,1t,late flick,EASY,MEDIUM,23
+2,1,squeeze,wad,no,MEDIUM,NO,24
+2,2,blip,after blip,after blip,EASY,MEDIUM,26
+2,3,l2l around f,wad,ez,MEDIUM,MEDIUM,28
+2,4,l2b tdhh landing,wad,late,MEDIUM,MEDIUM,32
+2,5,stair2fence,-11t/0t,no,EASY,NO,35
+2,6,pane 2td slime,"delayed wad, press d bit before slime","just in, no turnout",MEDIUM,NO,36
+2,7,last,45,,EASY,MEDIUM,41
+3,1,slime2vine,"1t, relase 2t after slime",on vine,EASY,MEDIUM,42
+3,2,anvil2l,0t,no,EASY,NO,43
+3,3,b2w2w,0t on blip,no,EASY,NO,44
+3,4,l2blip,-1t? on blip 0t,no,EASY,NO,45
+3,5,snow2chest,1t,no,EASY,NO,46
+3,6,chest2egg cross,0t,no,EASY,NO,47
+3,7,water cw2b2s,a for 1t 3t(?) after blipping,no,EASY,NO,48
+3,8,s2p,6t,no,EASY,NO,51
+3,9,p2b below pane,no,no,NO,NO,54
+4,1,first jump,0t,"1t, sharp",EASY,MEDIUM,56
+4,2,sensor2anvil,wad,no,MEDIUM,NO,59
+4,3,anvil2s around td,"release d 1t before jumping, 6t",no,EASY,NO,60
+4,4,s2b,no,no,NO,NO,62
+4,5,nix neo hhmm,~4t,smooth preturn to 0,EASY,MEDIUM,64
+4,6,pane2egg,1t,no,EASY,NO,66
+4,7,egg2pane,1t,no,EASY,NO,67
+4,8,p2s squueze,1t,no,EASY,NO,69
+4,9,final slime,45 strafe ->,"if 3t, very late, if 2t, a bit earlier",EASY,MEDIUM,70
+5,1,4+.5,no,small,NO,MEDIUM,71
+5,2,slime,0t,,EASY,MEDIUM,73
+5,3,next slime,,yes,EASY,MEDIUM,76
+5,4,l2td+1,wdwa,,MEDIUM,MEDIUM,78
+5,5,squeeze2water,after ladder,after ladder,EASY,MEDIUM,82
+5,6,fence bfly,1t,,EASY,MEDIUM,84
+5,7,3bc sbbfly,wad,,MEDIUM,MEDIUM,88
+6,1,chain to chest,"1t, release after a few ticks",before pane,EASY,MEDIUM,89
+6,2,4+.5,no,microturn out,NO,MEDIUM,91
+6,3,blip,,no,EASY,NO,93
+6,4,2.5bc s2s2b,no,flick on jump,NO,MEDIUM,95
+6,5,b2s,1t,"late, smooth",EASY,MEDIUM,96
+6,6,slime,wdwa,yes,MEDIUM,MEDIUM,98
+7,1,first jump,,,EASY,MEDIUM,100
+7,2,tcw2b,2t,no,EASY,NO,104
+7,3,3bc b2c,,,EASY,MEDIUM,105
+7,4,water,no,no,NO,NO,108
+7,5,2.5bc to cake,1t,,EASY,MEDIUM,109
+7,6,slime,on jump,smooth to 45,EASY,MEDIUM,110
+7,7,td2s,no,no,NO,NO,111
+7,8,last jump,,,EASY,MEDIUM,112
+8,1,first jump,no,no,NO,NO,115
+8,2,b2p,wad,no,MEDIUM,NO,117
+8,3,sp2t2cb,"wad, switch back quickly after",no,MEDIUM,NO,119
+8,4,nix,0t,,EASY,MEDIUM,121
+8,5,l2cake,no,no,NO,NO,124
+8,6,slime,0t,turn to 90,EASY,MEDIUM,125
+8,7,snow2f,no,no,NO,NO,130
+8,8,f2sp,wad,,MEDIUM,MEDIUM,132
+8,9,p2cake,,small (recommended),EASY,MEDIUM,133
+8,10,last jump,"hold a the entire time, tap d on jump",,EASY,MEDIUM,134
+9,1,water 3b,,,EASY,MEDIUM,139
+9,2,vine to water under slab,no,no,NO,NO,142
+9,3,water to slime to vine,,late,EASY,MEDIUM,143
+9,4,last jump,"Add W after leaving vine. W+D for 3 ticks, then release D",no,EASY,NO,146
+10,1,p2p2sp,"wad, switch back at some point",optional,MEDIUM,MEDIUM,149
+10,2,p2p +1,"wdwa, switch to d soon after",recommended,MEDIUM,MEDIUM,151
+10,3,sp2cake,wad,,MEDIUM,MEDIUM,152
+10,4,cake2tcw2tdsq,no,no,NO,NO,155
+10,5,piston2anvil,3t,no,EASY,NO,157
+10,6,chain2ec,no,preturn,NO,MEDIUM,158
+10,7,last slime,wad,,MEDIUM,MEDIUM,162
+10,8,last jump,no,no,NO,NO,163
+11,1,p2b +1,wdwa,,MEDIUM,MEDIUM,164
+11,2,cobweb jump,wdwa,,MEDIUM,MEDIUM,166
+11,3,p2td,0t,no,EASY,NO,168
+11,4,cw bfly slime,wad,,MEDIUM,MEDIUM,170
+11,5,next slime,,,EASY,MEDIUM,173
+11,6,piston2vine,wdwa,no,MEDIUM,NO,177
+11,7,b2c td squeeze,wad,,MEDIUM,MEDIUM,179
+11,8,last jump,"jump without strafe, then strafe again later",late,EASY,MEDIUM,181
+12,1,winged neup chain,wad,no,MEDIUM,NO,182
+12,2,anvilhh p2slime,,straight after first jam,EASY,MEDIUM,183
+12,3,4+1,,,EASY,MEDIUM,185
+12,4,neo around cw,a at some point,no,EASY,NO,186
+12,5,sensor2bed,,before jumping,EASY,MEDIUM,187
+12,6,squeeze,,,EASY,MEDIUM,192
+12,7,a2h bfly,wad,late,MEDIUM,MEDIUM,196
+12,8,h2endportal,no,no,NO,NO,197
+13,1,first jump,,,EASY,MEDIUM,198
+13,2,td2water2slime2water,no,"smooth, 1t after",NO,MEDIUM,200
+13,3,water2head,Hold D right after bump,"Turn 90 degrees twice, first one can be smooth",EASY,MEDIUM,202
+13,4,head2pane,wad,sharp,MEDIUM,MEDIUM,204
+13,5,p2s,wdwa,,MEDIUM,MEDIUM,206
+13,6,anvil2fg with web,,,EASY,MEDIUM,207
+13,7,fg2p2p2c,"hold d, jump off first pane without strafe, tap a for 2t after jumping off first pane",,EASY,MEDIUM,208
+13,8,last jump,,,EASY,MEDIUM,211
+14,1,hopper2tdsq,1t,the turn in is important,EASY,MEDIUM,214
+14,2,tdsq2l,tap d for 2t on jump,stay on,EASY,MEDIUM,216
+14,3,e2b2piston,45,first straight and then 45,EASY,MEDIUM,220
+14,4,piston2b over pane,wdwa,,MEDIUM,MEDIUM,222
+14,5,slime,wad,,MEDIUM,MEDIUM,225
+14,6,last jump,,,EASY,MEDIUM,229
+15,1,first jump,,,EASY,MEDIUM,232
+15,2,chain,no,yes,NO,MEDIUM,235
+15,3,u neo around td,,,EASY,MEDIUM,238
+15,4,b2cake around head,wad,no,MEDIUM,NO,239
+15,5,cake2pane,1t,yes,EASY,MEDIUM,240
+15,6,pane2pane2slab nix around chest,wdwa,,MEDIUM,MEDIUM,241
+15,7,last s2f,2-5t,2-5t,EASY,MEDIUM,242
+16,1,first jump,1t,no,EASY,NO,244
+16,2,l2p2p +1,wdwa,optional,MEDIUM,MEDIUM,245
+16,3,Slime,"1t a, switch to d before slime",left then right,EASY,MEDIUM,247
+16,4,r2l cobweb avoid,after jump,after jump,EASY,MEDIUM,248
+16,5,l2p,2/3t,to stay on pane,EASY,MEDIUM,249
+16,6,pane2gap over td,wad,no,MEDIUM,NO,250
+16,7,3bc p2l,wad,late,MEDIUM,MEDIUM,252
+16,8,last jump,"wdwa on 2bc, release a bit later",left on pane and then into squeeze,MEDIUM,MEDIUM,257
