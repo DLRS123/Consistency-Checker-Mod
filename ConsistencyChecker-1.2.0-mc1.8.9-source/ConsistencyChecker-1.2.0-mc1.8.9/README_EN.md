@@ -29,10 +29,6 @@ The top-left corner of the panel now contains the map tools:
 
 ![Open map selector](docs/screenshots/map-dropdown.png)
 
-![The native file browser opened by the + button](docs/screenshots/import-dialog.png)
-
-> The test machine uses a Chinese-locale Windows, so the buttons in that system file dialog are in Chinese. Everything drawn by the mod — panel title, status messages and labels — is in English.
-
 Each map has its **own** course (checkpoint and jump definitions), attempt/success counters, per-jump Strat/Turn difficulty, current checkpoint and most recent undoable action. Switching maps never carries data from one map to another. Forecasts pool history only among jumps **in the current map**; they never borrow data across maps.
 
 ### Workbook requirements and parsing
@@ -99,7 +95,7 @@ Clicking a Strat or Turn cell immediately recalculates and saves the table, each
 |---|---|---|
 | `No` | Blue | Old `Lowest` |
 | `Easy` | Green | Old `Medium` |
-| `Medium` | Yellow (not the orange used for high probability numbers) | Old `Highest` / `Higher` |
+| `Medium` | Yellow | Old `Highest` / `Higher` |
 | `Hard` | Red | **Player-selected only**; reference values never produce Hard |
 
 ### How scores are recorded (unchanged)
