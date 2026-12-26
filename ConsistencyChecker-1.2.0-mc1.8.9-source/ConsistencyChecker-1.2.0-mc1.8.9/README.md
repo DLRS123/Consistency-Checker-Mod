@@ -27,10 +27,6 @@ Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](docs/scree
 
 ![地图下拉栏](docs/screenshots/map-dropdown.png)
 
-![点击 + 打开系统文件浏览器](docs/screenshots/import-dialog.png)
-
-> 你的电脑是中文 Windows，所以示例里的文件浏览器按钮是系统中文；模组自身的标题、状态提示和统计面板全部是英文。
-
 每张地图有**自己的**：课程（CP 与跳跃定义）、尝试/成功计数、逐跳 Strat/Turn 难度、当前 CP、最近一条可撤销成绩。切换地图不会把一张图的数据带到另一张图；预测只汇总**当前地图**内同类别的历史，不跨地图借数据。
 
 ### 工作簿要求与解析规则
@@ -97,7 +93,7 @@ Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](docs/scree
 |---|---|---|
 | `No` | 蓝色 | 旧 `Lowest` |
 | `Easy` | 绿色 | 旧 `Medium` |
-| `Medium` | 黄色（不是 Higher 的橙色） | 旧 `Highest` / `Higher` |
+| `Medium` | 黄色 | 旧 `Highest` / `Higher` |
 | `Hard` | 红色 | **只由玩家选择**；表格参考值不会产生 Hard |
 
 ### 成绩标记规则（未变）
