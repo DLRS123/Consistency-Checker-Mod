@@ -207,7 +207,10 @@ For example, after recording one failure on Microcosms CP1 jump 4 (`td2slime`) a
 
 Requirements: **JDK 8** (`JAVA_HOME` pointing to it) and network access for the first build (Minecraft 1.8.9 / Forge 11.15.1.2318 / MCP stable_22 mappings).
 
+For a Git clone, start in the repository root. If you downloaded the source archive, open the extracted folder containing `gradlew.bat` and start at the `JAVA_HOME` line.
+
 ```powershell
+Set-Location ./ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9
 $env:JAVA_HOME = 'C:\path\to\jdk8'
 .\gradlew.bat setupDecompWorkspace   # first time: generate the deobfuscated workspace
 .\gradlew.bat clean test build       # 34 tests + reobfuscate and build the installable jar

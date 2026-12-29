@@ -1,8 +1,12 @@
 # ConsistencyChecker — Minecraft 1.8.9 / Forge
 
+[English](README.md) | 中文
+
+下载 [模组 JAR](ConsistencyChecker-1.2.0-mc1.8.9.jar) · [源码压缩包](ConsistencyChecker-1.2.0-mc1.8.9-source.zip)
+
 适用于 **Minecraft 1.8.9 + Forge** 的客户端模组。内置 Submerged（16 个存档点、122 个跳跃），并可从 `.xlsx` 导入其它同格式跑酷地图；用英文界面完成选图、手动记成绩、逐跳调整难度和预测下一次通关概率。
 
-![ConsistencyChecker 1.2.0：Microcosms 地图](docs/screenshots/stats-panel.png)
+![ConsistencyChecker 1.2.0：Microcosms 地图](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/screenshots/stats-panel.png)
 
 > 截图为测试世界：从样例工作簿 `HPK Microcosms` 导入的 **Microcosms**（8 存档点、54 跳）。里面是手动录入的演示数据（CP1 第 4 跳失败一次，Strat 手动设为 `Hard*`），不是你的存档或真实成绩。
 
@@ -11,10 +15,10 @@
 - **当前版本**：`1.2.0`，模组显示名 **ConsistencyChecker**。
 - **模组目标**：Minecraft **1.8.9**，Forge **11.15.1.2318**（`clientSideOnly = true`）。
 - **运行环境**：Java 8；仅客户端安装即可。不需要 Fabric、NeoForge 或其它 API 模组，也不需要额外安装 Apache POI。
-- **安装**：把 [ConsistencyChecker-1.2.0-mc1.8.9.jar](dist/ConsistencyChecker-1.2.0-mc1.8.9.jar) 复制到 **1.8.9 Forge 实例**的 `mods` 文件夹。如果 `mods` 里还留着旧版 jar，请先移除旧 jar，再用带 Forge 的 1.8.9 配置启动。
+- **安装**：把 [ConsistencyChecker-1.2.0-mc1.8.9.jar](ConsistencyChecker-1.2.0-mc1.8.9.jar) 复制到 **1.8.9 Forge 实例**的 `mods` 文件夹。如果 `mods` 里还留着旧版 jar，请先移除旧 jar，再用带 Forge 的 1.8.9 配置启动。
 - **界面语言**：英文；`+` 按钮打开的是操作系统自带的文件选择窗口，所以窗口按钮会跟随你的系统语言。
 
-Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](docs/screenshots/title-forge-1.8.9.png)）。内部 mod id、快捷键分类和配置文件名保持兼容，1.0.0 / 1.1.0 的记录会自动保留。
+Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/screenshots/title-forge-1.8.9.png)）。内部 mod id、快捷键分类和配置文件名保持兼容，1.0.0 / 1.1.0 的记录会自动保留。
 
 ## 多地图与 `.xlsx` 导入
 
@@ -25,7 +29,7 @@ Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](docs/scree
 - **地图下拉栏**：显示当前地图名，点击展开所有已存在的地图（内置的 `Submerged` 和所有成功导入的地图），点击名字即可切换。地图较多放不下时可用鼠标滚轮滚动列表。
 - **`+` 按钮**：打开系统文件浏览器（原生打开文件对话框），选择一个 `.xlsx` 文件即可导入。新地图成功后会自动加入下拉栏并被选中；取消或出错不会改变当前地图和已有统计。
 
-![地图下拉栏](docs/screenshots/map-dropdown.png)
+![地图下拉栏](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/screenshots/map-dropdown.png)
 
 每张地图有**自己的**：课程（CP 与跳跃定义）、尝试/成功计数、逐跳 Strat/Turn 难度、当前 CP、最近一条可撤销成绩。切换地图不会把一张图的数据带到另一张图；预测只汇总**当前地图**内同类别的历史，不跨地图借数据。
 
@@ -55,7 +59,7 @@ Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](docs/scree
 
 ### 样例验证：`test_sheet.xlsx`
 
-本次用到的 [test_sheet.xlsx](src/test/resources/workbooks/test_sheet.xlsx)（测试资源，不随运行时 jar 分发）实际内容：
+本次用到的 [test_sheet.xlsx](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/src/test/resources/workbooks/test_sheet.xlsx)（测试资源，不随运行时 jar 分发）实际内容：
 
 - 唯一工作表标题：`HPK Microcosms` → 地图名 **`Microcosms`**。
 - **8 个 CP、54 个跳跃**；各 CP 跳数：`5, 6, 8, 7, 7, 8, 10, 3`。
@@ -120,11 +124,11 @@ Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](docs/scree
 | 顶部数字 | 下一次尝试通关当前地图当前 CP 的预期概率 |
 | 图表 | 到达第 j 跳的概率 `A_j`（不是通过率）；标题里的 `/ N` 使用当前地图的总 CP 数 |
 
-概率数字的辅助色（≥75% 绿、≥50% 黄、≥25% 橙、更低红）与难度格子的四色是两套含义。CP8 的 10 行在 1200×720 窗口下仍完整显示，见 [十行布局](docs/screenshots/checkpoint-8-ten-jumps.png)。调整后的当前地图图表见 [图表浮层](docs/screenshots/chart-overlay.png)。
+概率数字的辅助色（≥75% 绿、≥50% 黄、≥25% 橙、更低红）与难度格子的四色是两套含义。CP8 的 10 行在 1200×720 窗口下仍完整显示，见 [十行布局](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/screenshots/checkpoint-8-ten-jumps.png)。调整后的当前地图图表见 [图表浮层](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/screenshots/chart-overlay.png)。
 
 ## 内置 Submerged 数据
 
-源工作簿工作表为 `HPK Submerged`；只读 A、B、G、H 列。内置 16 CP、122 跳；导入脚本和审计 [docs/submerged_jumps.csv](docs/submerged_jumps.csv) 保持可重跑：[tools/import_submerged.py](tools/import_submerged.py)。
+源工作簿工作表为 `HPK Submerged`；只读 A、B、G、H 列。内置 16 CP、122 跳；导入脚本和审计 [docs/submerged_jumps.csv](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/submerged_jumps.csv) 保持可重跑：[tools/import_submerged.py](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/tools/import_submerged.py)。
 
 | CP | 跳数 | CP | 跳数 | CP | 跳数 | CP | 跳数 |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -149,11 +153,11 @@ Mod List 中显示 `ConsistencyChecker 1.2.0`（见 [Mod List 截图](docs/scree
 | Medium | 9 | 1 | 26 | 0 |
 | Hard | 0 | 0 | 0 | 0 |
 
-调整后 16 类都可能出现。逐跳审计见 [docs/submerged_jumps.csv](docs/submerged_jumps.csv)；随 jar 的数据是 [submerged.json](src/main/resources/assets/submergedparkour/data/submerged.json)。
+调整后 16 类都可能出现。逐跳审计见 [docs/submerged_jumps.csv](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/submerged_jumps.csv)；随 jar 的数据是 [submerged.json](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/src/main/resources/assets/submergedparkour/data/submerged.json)。
 
 ## 预测模型（未变，按地图独立）
 
-完整推导见 [docs/forecast-model.md](docs/forecast-model.md)。当前跳跃的生效类别 `c = (Strat实际档, Turn实际档)`；先验：
+完整推导见 [docs/forecast-model.md](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/docs/forecast-model.md)。当前跳跃的生效类别 `c = (Strat实际档, Turn实际档)`；先验：
 
 ```
 μ(c) = 0.985 × strafeFactor(Strat档) × turnFactor(Turn档)
@@ -202,7 +206,10 @@ p_i    = (4 × θ_c(i) + s_i) / (4 + n_i)
 
 要求：**JDK 8**（`JAVA_HOME` 指向 JDK 8）和首次构建时的网络（下载 Minecraft 1.8.9 / Forge 11.15.1.2318 / MCP stable_22 映射）。
 
+克隆仓库后，请在仓库根目录执行下面的命令。如果下载的是源码压缩包，请先进入解压后包含 `gradlew.bat` 的目录，从设置 `JAVA_HOME` 那一行开始执行。
+
 ```powershell
+Set-Location ./ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9
 $env:JAVA_HOME = 'C:\path\to\jdk8'
 .\gradlew.bat setupDecompWorkspace   # 首次：生成反混淆开发工作区
 .\gradlew.bat clean test build       # 34 个测试 + 重新混淆并生成可安装 jar
@@ -246,4 +253,4 @@ python tools/import_submerged.py "C:\path\to\Spreadsheet.xlsx" `
 
 ## 许可
 
-[MIT](LICENSE)。源表路线只用于按需求导出跳跃名和参考难度标签；完整工作簿不随源码分发。测试资源中的 `test_sheet.xlsx` 是用户提供用于验证导入的样例，不进入运行时 jar。
+[MIT](ConsistencyChecker-1.2.0-mc1.8.9-source/ConsistencyChecker-1.2.0-mc1.8.9/LICENSE)。源表路线只用于按需求导出跳跃名和参考难度标签；完整工作簿不随源码分发。测试资源中的 `test_sheet.xlsx` 是用户提供用于验证导入的样例，不进入运行时 jar。
