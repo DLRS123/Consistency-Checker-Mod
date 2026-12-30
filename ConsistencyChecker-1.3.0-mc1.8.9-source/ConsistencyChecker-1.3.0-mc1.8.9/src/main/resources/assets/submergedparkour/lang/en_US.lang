@@ -1,0 +1,90 @@
+key.categories.submergedparkour=Submerged Parkour
+key.submergedparkour.open=Open statistics panel
+key.submergedparkour.chart=Show/hide arrival probability chart
+
+screen.submergedparkour.title=%s Consistency Stats
+screen.submergedparkour.meta=%s - %s jumps
+screen.submergedparkour.checkpoint=Checkpoint %s / %s
+screen.submergedparkour.clear_label=Next attempt - expected checkpoint clear probability
+screen.submergedparkour.clear_formula=P(clear) = product of each jump's next-success rate (independence assumed)
+screen.submergedparkour.died_here=Died here
+screen.submergedparkour.undo=Undo last
+screen.submergedparkour.reset=Reset CP
+screen.submergedparkour.reset_confirm=Confirm
+screen.submergedparkour.cleared=Cleared CP
+screen.submergedparkour.chart=Open chart
+screen.submergedparkour.close=Close
+screen.submergedparkour.delete_map=Delete map
+screen.submergedparkour.delete_map_confirm=Confirm delete
+
+table.submergedparkour.jump=Jump name
+table.submergedparkour.strafe=Strat
+table.submergedparkour.turn=Turn
+table.submergedparkour.attempts=Tries
+table.submergedparkour.successes=Wins
+table.submergedparkour.observed=Actual
+table.submergedparkour.next=Next
+table.submergedparkour.record=Record
+table.submergedparkour.edit=Edit
+
+button.submergedparkour.delete_jump=X
+button.submergedparkour.add_jump=+
+
+difficulty.submergedparkour.no=No
+difficulty.submergedparkour.easy=Easy
+difficulty.submergedparkour.medium=Medium
+difficulty.submergedparkour.hard=Hard
+
+status.submergedparkour.initial=Click Strat/Turn to cycle difficulty (* = custom). 'Died here'/'Cleared CP' record; Ctrl+Z undoes.
+status.submergedparkour.checkpoint_changed=Switched to checkpoint %s.
+status.submergedparkour.difficulty_changed=%s jump %s '%s': %s -> %s (%s). Forecast updated.
+status.submergedparkour.death_first=Recorded: died on jump 1 '%s'. That jump gets 1 try and 0 wins.
+status.submergedparkour.death_later=Recorded: died on jump %s '%s'. Jumps 1-%s each get 1 win.
+status.submergedparkour.cleared=Cleared checkpoint %s: all %s jumps get 1 win each.
+status.submergedparkour.undone_death=Undid: checkpoint %s, death record on jump %s.
+status.submergedparkour.undone_clear=Undid: checkpoint %s clear record.
+status.submergedparkour.undo_empty=Nothing to undo.
+status.submergedparkour.undo_failed=Could not undo: the record is inconsistent with the current counters.
+status.submergedparkour.reset_confirm=Click 'Confirm' again to erase checkpoint %s statistics. This cannot be undone.
+status.submergedparkour.reset_done=Cleared the statistics for checkpoint %s.
+status.submergedparkour.reset_cancelled=Reset cancelled.
+status.submergedparkour.save_failed=Save failed: check the log; records from this session may not be kept.
+status.submergedparkour.map_switched=Switched to map '%s'. Forecast updated.
+status.submergedparkour.import_cancelled=Import cancelled.
+status.submergedparkour.import_failed=Import failed: %s
+status.submergedparkour.imported_new=Imported '%s': %s checkpoints, %s jumps. Selected.
+status.submergedparkour.imported_updated=Updated '%s': %s checkpoints, %s jumps. Matching records kept.
+status.submergedparkour.delete_map_confirm=Delete imported map '%s' and all its records? Click 'Confirm delete' to continue.
+status.submergedparkour.delete_map_done=Deleted imported map '%s'. Its records were removed.
+status.submergedparkour.delete_map_cancelled=Map deletion cancelled.
+status.submergedparkour.delete_builtin=The built-in Submerged map cannot be deleted.
+status.submergedparkour.builtin_readonly=The built-in Submerged map cannot be edited.
+status.submergedparkour.jump_add_cancelled=Add jump cancelled.
+status.submergedparkour.jump_added=Added jump %s '%s' after jump %s. Defaults Easy/Easy; undo slot cleared.
+status.submergedparkour.jump_deleted=Deleted jump %s '%s' from checkpoint %s. Later jumps renumbered; undo slot cleared.
+status.submergedparkour.jump_delete_only=A checkpoint must keep at least one jump.
+status.submergedparkour.jump_edit_failed=Jump edit failed: %s
+
+dialog.submergedparkour.import=Import map workbook (.xlsx)
+
+modal.submergedparkour.add_jump_title=Add jump
+modal.submergedparkour.add_jump_context=Checkpoint %s, after jump %s '%s'
+modal.submergedparkour.jump_name=Jump name
+modal.submergedparkour.add_jump_hint=New jump starts with Strat Easy and Turn Easy.
+modal.submergedparkour.add_jump=Add jump
+modal.submergedparkour.cancel=Cancel
+modal.submergedparkour.name_required=Enter a jump name first.
+modal.submergedparkour.name_too_long=Use at most %s characters.
+modal.submergedparkour.overwrite_title=Overwrite existing map?
+modal.submergedparkour.overwrite_message=A map named '%s' already exists.
+modal.submergedparkour.overwrite_detail=Overwrite replaces its course and reference difficulties.
+modal.submergedparkour.overwrite_records=Records at matching checkpoint and jump positions are kept.
+modal.submergedparkour.overwrite_added=Newly added jumps start at zero.
+modal.submergedparkour.overwrite=Overwrite
+modal.submergedparkour.cancel_import=Cancel import
+
+chart.submergedparkour.title=Arrival probability - Checkpoint %s / %s
+chart.submergedparkour.next_clear=Next clear %s
+chart.submergedparkour.axis_hint=X: jump number - Y: probability of reaching that jump on the next attempt
+chart.submergedparkour.legend=* Chance of reaching jump j - jumps assumed independent
+chart.submergedparkour.footer_hint=J hide chart - K open statistics

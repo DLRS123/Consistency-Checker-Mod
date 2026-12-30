@@ -1,0 +1,16 @@
+[
+{
+  "modid": "submergedparkour",
+  "name": "ConsistencyChecker",
+  "description": "Multi-map checkpoint statistics for Submerged and other .xlsx parkour maps, with import, scrollable long checkpoint tables, jump add/delete editing, map deletion, manually adjustable Strat/Turn difficulty, next-attempt forecasts, and a J-key arrival-probability chart.",
+  "version": "1.3.0",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["ConsistencyChecker"],
+  "credits": "",
+  "logoFile": "submergedparkour.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]
